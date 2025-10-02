@@ -1,0 +1,44 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="H9yyeQdmjGx-I66WJywL">
+    <mxGraphModel dx="514" dy="493" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-1" value="Person" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="160" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-2" value="- name: String&lt;div&gt;- address: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="AUgGO9eaT0M6PRT9zDC_-1" vertex="1">
+          <mxGeometry y="26" width="220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-3" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="AUgGO9eaT0M6PRT9zDC_-1" vertex="1">
+          <mxGeometry y="60" width="220" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-4" value="Person(name: String, address: String)&lt;div&gt;getAddress(): String&lt;br&gt;&lt;div&gt;set(address: String): void&lt;br&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="AUgGO9eaT0M6PRT9zDC_-1" vertex="1">
+          <mxGeometry y="68" width="220" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-5" value="BankAccount" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="120" y="160" width="170" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-6" value="- balance: int&lt;div&gt;- owner: Person&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="AUgGO9eaT0M6PRT9zDC_-5" vertex="1">
+          <mxGeometry y="26" width="170" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-7" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="AUgGO9eaT0M6PRT9zDC_-5" vertex="1">
+          <mxGeometry y="60" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-8" value="BankAccount(Person)&lt;div&gt;BankAccount(Person, int)&lt;/div&gt;&lt;div&gt;getBalance(): int&lt;/div&gt;&lt;div&gt;deposit(money: int): void&lt;/div&gt;&lt;div&gt;withdraw(money: int): void&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="AUgGO9eaT0M6PRT9zDC_-5" vertex="1">
+          <mxGeometry y="68" width="170" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="AUgGO9eaT0M6PRT9zDC_-9" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="AUgGO9eaT0M6PRT9zDC_-5" target="AUgGO9eaT0M6PRT9zDC_-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="410" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="300" y="180" />
+              <mxPoint x="300" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
