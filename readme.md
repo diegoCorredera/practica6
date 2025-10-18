@@ -1,0 +1,1 @@
+esta es la entrega de la practica6, creo que es efectivamente como lo he hecho... no estoy seguro del todo, pero entiendo que es. Después de cambiar el constructor, se me empezaron a perder los imports del org de los test, así porque teel día revelde supongo. No se, bueno ahí va el asunto
